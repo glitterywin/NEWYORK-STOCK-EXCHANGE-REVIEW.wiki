@@ -1,0 +1,1 @@
+Welcome to the NEWYORK-STOCK-EXCHANGE-REVIEW wiki!
